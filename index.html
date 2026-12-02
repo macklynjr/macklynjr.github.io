@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#10172a">
+    <title>Uncle Mack and the Book of Remembering</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="masthead">
+        <div>
+          <p class="eyebrow">A little story about finding your way</p>
+          <h1>Uncle Mack <span>and the Book of Remembering</span></h1>
+        </div>
+        <button id="restart" class="restart-button" type="button">Start over</button>
+      </header>
+
+      <section class="game-frame" aria-label="Game">
+        <canvas id="game" width="960" height="540" aria-label="Adventure game scene">
+          Your browser does not support canvas.
+        </canvas>
+      </section>
+
+      <section class="dashboard">
+        <div class="panel objective-panel">
+          <h2>What Mack remembers</h2>
+          <p id="objective">Find a way through the woods and search the old library for a book that might bring your memories home.</p>
+          <h2 class="inventory-heading">Pockets</h2>
+          <ul id="inventory" class="inventory" aria-live="polite">
+            <li class="empty-pocket">Nothing yet</li>
+          </ul>
+        </div>
+        <div class="panel journal-panel">
+          <h2>Mack's journal</h2>
+          <p id="message" aria-live="polite">A cool breeze stirs the grass. Somewhere beyond the village, a forgotten book is waiting.</p>
+          <p class="controls"><strong>Move</strong> WASD / arrow keys <span>·</span> <strong>Look / use</strong> E or Space</p>
+        </div>
+      </section>
+      <footer>Explore at your own pace. The world is full of small things worth remembering.</footer>
+    </main>
+    <script src="game.js"></script>
+  </body>
+</html>
